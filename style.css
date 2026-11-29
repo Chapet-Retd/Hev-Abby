@@ -299,5 +299,18 @@ footer {
         right: -15%;
         bottom: -50px;
     }
-}
 
+
+nav a {
+    color: #f5df45;
+        text-decoration: none;
+    }
+
+            nav a:hover {
+                color: white;
+                }
+
+                nav a:visited {
+                    color: #f5df45;
+                    }
+}
