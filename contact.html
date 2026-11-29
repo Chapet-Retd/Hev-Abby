@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Gab's Cram</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+<header>
+    <h2>GAB'S CRAM</h2>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="interests.html">INTERESTS</a>
+        <a href="journey.html">JOURNEY</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="goals.html">GOALS</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+</header>
+
+<main class="contact-page">
+    <section class="contact-intro">
+        <p class="eyebrow">08 // CONTACT</p>
+        <h1>Let's connect.</h1>
+        <p class="muted">Have something to say, a question to ask, or just want to connect? Feel free to send me a message.</p>
+    </section>
+
+    <section class="contact-layout">
+        <div class="contact-info">
+            <h2>Find me online</h2>
+            <p class="muted">You can find me through these platforms.</p>
+            <div class="contact-item"><h3>Email</h3><p>your-email@example.com</p></div>
+            <div class="contact-item"><h3>Instagram</h3><p>@yourusername</p></div>
+            <div class="contact-item"><h3>Facebook</h3><p>Your Facebook username</p></div>
+            <div class="contact-item"><h3>Location</h3><p>Philippines</p></div>
+        </div>
+
+        <div class="contact-form card">
+            <h2>Send a message</h2>
+            <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" name="Name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your email</label>
+                        <input type="email" id="email" name="Email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="Subject" placeholder="What's this about?" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="Message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+                <button type="submit" class="contact-button">SEND MESSAGE →</button>
+            </form>
+            <p class="muted form-note">Thanks for visiting my website.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>GAB'S CRAM // Personal Website</p>
+    <p>Made with HTML &amp; CSS.</p>
+</footer>
+</body>
+</html>
