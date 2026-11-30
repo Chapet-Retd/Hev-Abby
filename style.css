@@ -1,3 +1,5 @@
+python3 -m http.server 8000
+
 /* Gab's Cram - personal website */
 /* Main colors and general layout */
 * {
@@ -61,8 +63,13 @@ nav ul a {
     transition: color 0.2s;
 }
 
+nav ul a:visited {
+    color: var(--text);
+}
+
 nav ul a:hover,
-nav ul a.active {
+nav ul a.active,
+nav ul a:visited.active {
     color: var(--yellow);
 }
 
@@ -271,6 +278,51 @@ footer {
     font-size: 13px;
 }
 
+/* Contact page styling */
+.contact-page {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 25px;
+}
+.contact-intro { margin-bottom: 50px; }
+.contact-intro h1 { font-size: 50px; margin: 15px 0; }
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+}
+.contact-info h2, .contact-form h2 { margin-bottom: 15px; }
+.contact-item { border-bottom: 1px solid #333; padding: 20px 0; }
+.contact-item h3 { color: var(--yellow); font-size: 14px; margin-bottom: 8px; }
+.contact-item p { color: #ccc; }
+.contact-form { padding: 25px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-size: 13px; }
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: #111;
+    border: 1px solid #333;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+.form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--yellow); }
+.form-group textarea { resize: vertical; }
+.contact-button {
+    width: 100%;
+    padding: 14px;
+    background: var(--yellow);
+    color: #111;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+.contact-button:hover { background: white; }
+.form-note { font-size: 12px; margin-top: 15px; }
+
 @media (max-width: 700px) {
     nav {
         flex-direction: column;
@@ -300,17 +352,19 @@ footer {
         bottom: -50px;
     }
 
-
-nav a {
-    color: #f5df45;
-        text-decoration: none;
+    .contact-layout {
+        grid-template-columns: 1fr;
     }
 
-            nav a:hover {
-                color: white;
-                }
+    .contact-intro h1 {
+        font-size: 36px;
+    }
 
-                nav a:visited {
-                    color: #f5df45;
-                    }
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-page {
+        padding: 30px 15px;
+    }
 }
